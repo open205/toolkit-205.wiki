@@ -67,10 +67,16 @@ The repository is now setup to run Python code for the project. However, Visual 
 
 In order to inform Visual Studio Code of this testing framework, open the Command Pallete and type the following:
 
-	`Python Configure Tests`
+	`Python: Configure Tests`
 
 Then select `pytest` when prompted to select a testing framework, and select `test` when asked to specify which folder contains this projects tests.
 
 This will create a new pane on the far left panel inside Visual Studio Code which looks like a lab beaker. This is the test panel. Click and open this panel to bring up the test menu. Here, the user can choose to run individual tests by pressing the green play button, or to debug a test by pressing the button which looks like a six legged bug.
+
+Last, we need to discover these tests. Open the Command Pallete and type the following:
+
+	`Python: Discover Tests`
+
+Follow the dialog and select the `test` folder as the folder which contains our tests.
 
 You're all set! Toolkit 205 is now ready for testing or development on your system.
