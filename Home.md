@@ -73,7 +73,7 @@ Then select `pytest` when prompted to select a testing framework, and select `te
 
 This will create a new pane on the far left panel inside Visual Studio Code which looks like a lab beaker. This is the test panel. Click and open this panel to bring up the test menu. Here, the user can choose to run individual tests by pressing the green play button, or to debug a test by pressing the button which looks like a six legged bug.
 
-Last, we need to discover these tests. Open the Command Pallete and type the following:
+Last, we need to discover these tests. Open the Command Palette and type the following:
 
 	`Python: Discover Tests`
 
