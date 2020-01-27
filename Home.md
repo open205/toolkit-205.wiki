@@ -2,7 +2,7 @@
 
 This wiki provides a guide for setting up Toolkit 205 for testing and development inside of Visual Studio Code.
 
-Directons for downloading the Toolkit 205 repository can be found in the Toolkit 205 Readme file inside the repository on Github.
+Directions for downloading the Toolkit 205 repository can be found in the Toolkit 205 Readme file inside the repository on Github.
 
 ### Why Visual Studio Code?
 
@@ -17,13 +17,13 @@ Simply click the large blue button to start the download for the installer, and 
 
 The core components of Toolkit 205 are written in Python 3.x so a version of the Python 3 interpreter will be required to run the code and tests in the toolkit.
 
-The lastest version of Python 3 can be downloaded from the Python Organization [here](https://www.python.org/downloads/).
+The latest version of Python 3 can be downloaded from the Python Organization [here](https://www.python.org/downloads/).
 
 Alternatively, a popular way to add Python to a system is to use the Anaconda distributable. This can be downloaded for free [here](https://www.anaconda.com/distribution/).
 
 ## Configuring the Python Environment
 
-No matter which Python 3 interpreter is on your system, or which version of multiple you would like to use, Visual Studio Code will need to be configured to use the desired interpreter. To do this open the Command Pallete and  the command:
+No matter which Python 3 interpreter is on your system, or which version of multiple you would like to use, Visual Studio Code will need to be configured to use the desired interpreter. To do this open the Command Palette and  the command:
 
 	`Python: Select Interpreter`
 
@@ -31,7 +31,7 @@ This will allow you to choose between a list of known Python interpreters. Selec
 
 ## Getting Pipenv
 
-Topolkit 205 takes advantage of Pipenv, and environment and package management tool for python. To use this tool, pipenv will need to be installed.
+Toolkit 205 takes advantage of Pipenv, and environment and package management tool for python. To use this tool, pipenv will need to be installed.
 
 To install pipenv with Pip, the standard python package management tool, type the folowing into a command promp which has access to Python:
 
@@ -65,7 +65,7 @@ The repository is now setup to run Python code for the project. However, Visual 
 
 	`pytest`
 
-In order to inform Visual Studio Code of this testing framework, open the Command Pallete and type the following:
+In order to inform Visual Studio Code of this testing framework, open the Command Palette and type the following:
 
 	`Python: Configure Tests`
 
