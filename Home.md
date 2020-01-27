@@ -37,7 +37,7 @@ This will allow you to choose between a list of known Python interpreters. Selec
 
 Toolkit 205 takes advantage of Pipenv, and environment and package management tool for python. To use this tool, pipenv will need to be installed.
 
-To install pipenv with Pip, the standard python package management tool, type the folowing into a command promp which has access to Python:
+To install pipenv with Pip, the standard python package management tool, type the following into a command prompt which has access to Python:
 
 	`pip install pipenv`
 
@@ -49,7 +49,7 @@ To install pip with the Anaconda python distributable, open a "Conda Prompt" and
 
 With pipenv installed, the environment for Toolkit 205 can now be set up. Open Visual Studio Code, and open the the Toolkit 205 repository.
 
-Inside of Visual Studio Code, open a new terminal, and type the following command:
+Inside of Visual Studio Code, open a new terminal (Ctrl+`), and type the following command:
 
 	`pipenv install --dev`
 
@@ -59,7 +59,7 @@ In order to activate the environment
 
 ## Install Toolkit205
 
-With the environment now setup, it is time to add 'tk205' as a module available to Python. This is done by running the setup.py file in the repository. To do this, open the terminal in Visual Studio Code and run the following command:
+With the environment now setup, it is time to add 'tk205' as a module available to Python. This is done by running the setup.py file in the repository. To do this, open the terminal in Visual Studio Code, navigate to the toolkit-205 repository directory, and run the following command:
 
 	`pip install .`
 
