@@ -25,7 +25,7 @@ Alternatively, a popular way to add Python to a system is to use the Anaconda di
 
 No matter which Python 3 interpreter is on your system, or which version of multiple you would like to use, Visual Studio Code will need to be configured to use the desired interpreter. To do this open the Command Palette (Ctrl-Shift-P for Windows; Cmd-Shift-P on Mac) and start typing the command:
 
-        `Extensions: Install Extensions`
+	`Extensions: Install Extensions`
 
 Select/install the Python Extension published by Microsoft. When this is finished installing, open the Command Palette again and type:
 
